@@ -7,6 +7,7 @@ export function HomePage() {
     <>
       <title>Ecommerce Project</title>
       <Header />
+      <link rel="icon" href="home-favicon.png" />
 
       <div className="home-page">
         <div className="products-grid">
@@ -50,7 +51,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src="../src/assets/images/icons/checkmark.png" />
               Added
             </div>
 
@@ -99,7 +100,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src="../src/assets/images/icons/checkmark.png" />
               Added
             </div>
 
@@ -148,7 +149,7 @@ export function HomePage() {
             <div className="product-spacer"></div>
 
             <div className="added-to-cart">
-              <img src="images/icons/checkmark.png" />
+              <img src="../src/assets/images/icons/checkmark.png" />
               Added
             </div>
 

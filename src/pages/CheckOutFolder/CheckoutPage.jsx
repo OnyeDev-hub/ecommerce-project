@@ -7,6 +7,7 @@ export function CheckoutPage() {
       <title>Checkout</title>
 
       <CheckoutHeader />
+      <link rel="icon" href="cart-favicon.png" />
 
       <div className="checkout-page">
         <div className="page-title">Review your order</div>

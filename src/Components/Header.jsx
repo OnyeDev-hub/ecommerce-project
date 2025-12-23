@@ -1,34 +1,38 @@
-import { Link } from "react-router";
+import { NavLink } from "react-router";
 import "./Header.css";
+import HeaderLink from "../assets/images/logo-white.png";
+import MobileLogo from "../assets/images/mobile-logo-white.png";
+import CartIcon from "../assets/images/icons/cart-icon.png";
+import SearchIcon from "../assets/images/icons/search-icon.png";
 
 export function Header() {
   return (
     <div className="header">
       <div className="left-section">
-        <Link to="/" className="header-link">
-          <img className="logo" src="images/logo-white.png" />
-          <img className="mobile-logo" src="images/mobile-logo-white.png" />
-        </Link>
+        <NavLink to="/" className="header-link">
+          <img className="logo" src={HeaderLink} />
+          <img className="mobile-logo" src={MobileLogo} />
+        </NavLink>
       </div>
 
       <div className="middle-section">
         <input className="search-bar" type="text" placeholder="Search" />
 
         <button className="search-button">
-          <img className="search-icon" src="images/icons/search-icon.png" />
+          <img className="search-icon" src={SearchIcon} />
         </button>
       </div>
 
       <div className="right-section">
-        <Link className="orders-link header-link" to="/orderspage">
+        <NavLink className="orders-link header-link" to="/orderspage">
           <span className="orders-text">Orders</span>
-        </Link>
+        </NavLink>
 
-        <Link className="cart-link header-link" to="/checkout">
-          <img className="cart-icon" src="images/icons/cart-icon.png" />
+        <NavLink className="cart-link header-link" to="/checkout">
+          <img className="cart-icon" src={CartIcon} />
           <div className="cart-quantity">3</div>
           <div className="cart-text">Cart</div>
-        </Link>
+        </NavLink>
       </div>
     </div>
   );

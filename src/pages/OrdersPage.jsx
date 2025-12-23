@@ -1,3 +1,4 @@
+import { NavLink } from "react-router";
 import { Header } from "../Components/Header";
 import "./OrdersPage.css";
 
@@ -7,6 +8,7 @@ export function OrdersPage() {
       <title>Orders</title>
 
       <Header />
+      <link rel="icon" href="orders-favicon.png" />
 
       <div className="orders-page">
         <div className="page-title">Your Orders</div>
@@ -47,18 +49,18 @@ export function OrdersPage() {
                 <button className="buy-again-button button-primary">
                   <img
                     className="buy-again-icon"
-                    src="images/icons/buy-again.png"
+                    src="../src/assets/images/icons/buy-again.png"
                   />
                   <span className="buy-again-message">Add to Cart</span>
                 </button>
               </div>
 
               <div className="product-actions">
-                <a href="/tracking">
+                <NavLink to="/tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
-                </a>
+                </NavLink>
               </div>
 
               <div className="product-image-container">
@@ -76,18 +78,18 @@ export function OrdersPage() {
                 <button className="buy-again-button button-primary">
                   <img
                     className="buy-again-icon"
-                    src="images/icons/buy-again.png"
+                    src="../src/assets/images/icons/buy-again.png"
                   />
                   <span className="buy-again-message">Add to Cart</span>
                 </button>
               </div>
 
               <div className="product-actions">
-                <a href="/tracking">
+                <NavLink to="/tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
-                </a>
+                </NavLink>
               </div>
             </div>
           </div>
@@ -125,18 +127,18 @@ export function OrdersPage() {
                 <button className="buy-again-button button-primary">
                   <img
                     className="buy-again-icon"
-                    src="images/icons/buy-again.png"
+                    src="../src/assets/images/icons/buy-again.png"
                   />
                   <span className="buy-again-message">Add to Cart</span>
                 </button>
               </div>
 
               <div className="product-actions">
-                <a href="/tracking">
+                <NavLink to="/tracking">
                   <button className="track-package-button button-secondary">
                     Track package
                   </button>
-                </a>
+                </NavLink>
               </div>
             </div>
           </div>
